@@ -10,7 +10,7 @@ Outside of work I like building small tools, browser extensions, and side projec
 
 ## Side Projects
 
-- **[open-family-archive](https://github.com/Atcheee/open-family-archive):** Local-first family tree that tracks how certain each link is and why, with multiple chart/map/timeline views, GEDCOM import/export, and English/Swedish support.
+- **[open-family-archive](https://github.com/Atcheee/open-family-archive):** Local-first family tree that tracks how certain each link is and why, with chart/map/timeline views, GEDCOM import/export, English/Swedish support, and an [MCP server](https://github.com/Atcheee/open-family-archive/tree/main/mcp) so AI assistants can read the tree and its evidence safely (living people hidden by default, changes require approval). ([Live site](https://atcheee.github.io/open-family-archive/) · [Case study](https://atcheee.github.io/open-family-archive/#case-study))
 - **[Fragdex (scenthub)](https://github.com/Atcheee/scenthub):** Fragrance catalog, comparisons, clones, and 22 scent game modes.
 - **[DinSL](https://github.com/Atcheee/DinSL):** Real-time Stockholm SL transit departures.
 - **[playback-plus](https://github.com/Atcheee/playback-plus):** Browser extension with skipping, playback speed, and shortcuts for YouTube, Crunchyroll, HBO Max, and Disney+.
