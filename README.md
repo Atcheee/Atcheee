@@ -43,6 +43,24 @@ Core stack: **Next.js**, **React**, **TypeScript**, and **Payload CMS**, alongsi
 | **Quality & Operations** | Vitest, Playwright, GitHub Actions, Vercel, Google App Engine, Cloudflare, SSR/SSG/ISR, Caching, SEO, Release Management |
 | **Leadership & Delivery** | Project Management, Scoping & Estimation, Technical Coordination, Client Communication, QA, Launch & Incident Handling |
 
+## GitHub Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Atcheee&theme=github-dark-blue&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Atcheee&theme=default&hide_border=true" />
+    <img alt="Erik Hammarqvist's GitHub contribution streak" src="https://streak-stats.demolab.com?user=Atcheee&theme=default&hide_border=true" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Atcheee&theme=github-compact&hide_border=true&area=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Atcheee&theme=github-light&hide_border=true&area=true" />
+    <img alt="Erik Hammarqvist's GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Atcheee&theme=github-light&hide_border=true&area=true" />
+  </picture>
+</p>
+
 ---
 
 Languages: Swedish & English (professional working proficiency)
