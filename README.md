@@ -26,8 +26,8 @@ Outside of work I like building small tools, browser extensions, and side projec
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-12m-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-12m-light.svg" />
-    <img alt="GitHub contributions over the past 12 months" src="./assets/activity-12m-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-heatmap-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-heatmap-light.svg" />
+    <img alt="Per-day GitHub activity over the past 12 months" src="./assets/activity-heatmap-light.svg" />
   </picture>
 </p>
