@@ -1,39 +1,48 @@
-### Hi there 👋, My name is Erik Hammarqvist.
+# Erik Hammarqvist
 
-### Check out my website for some extra informaiton about me and what i do :D
-### https://atcheee.github.io/Portfolio/
-          
-### Or checkout my linkedin: [<img src='https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/erik-hammarqvist-610aa7231/)  
+**Web Developer & Technical Project Lead** at Addcode · Stockholm, Sweden
 
-## 🧰 Languages and Tools:
-<p align="center">
+[LinkedIn](https://www.linkedin.com/in/erik-hammarqvist) · [Email](mailto:erik.hammarqvist@outlook.com)
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" height="40" style="vertical-align:top; margin:4px"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="40" style="vertical-align:top; margin:4px" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" height="40" style="vertical-align:top; margin:4px" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" height="40" style="vertical-align:top; margin:4px" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-plain-wordmark.svg" height="40" style="vertical-align:top; margin:4px" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/svelte/svelte-original.svg" alt="Svelte" height="40" style="vertical-align:top; margin:4px" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original-wordmark.svg" height="40" style="vertical-align:top; margin:4px" />
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="Javascript" height="40" style="vertical-align:top; margin:4px">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" height="40" style="vertical-align:top; margin:4px" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" height="40" style="vertical-align:top; margin:4px" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg" alt="NodeJS" height="40" style="vertical-align:top; margin:4px" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" height="40" style="vertical-align:top; margin:4px" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" height="40" style="vertical-align:top; margin:4px" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain-wordmark.svg" alt="Git" height="40" style="vertical-align:top; margin:4px" />
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" alt="VS Code" height="40" style="vertical-align:top; margin:4px">
+---
 
-</p>
+Web developer at **Addcode** since 2023, leading client web projects end to end — from scoping and estimation through launch and production operations. Main developer on **Life at Spotify** since mid-2024 and sole architect and developer of **Arnold**, Addcode's modular CMS platform.
 
-## 📖 Learning:
-<p align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-plain-wordmark.svg" height="40" style="vertical-align:top; margin:4px" />
+Core stack: **Next.js**, **React**, **TypeScript**, and **Payload CMS**, alongside classic and headless **WordPress** platforms.
 
-</p>
+## Selected Work
 
-- 🔭 I’m currently working on improving my TypeScript knowledge
-- 🌱 I’m currently learning TypeScript
-- 💬 Ask me about Anything 
-- 📫 How to reach me: erik.hammarqvist@outlook.com 
-- ⚡ Fun fact: Love 🎮 Gaming 🎮 and ⚽ Football ⚽
+- **[Life at Spotify](https://lifeatspotify.com)** *(Main Developer, 2024 – Present)* — Spotify's global careers site (31 office locations, 16 job categories). Authored around three quarters of production commits since June 2024, built most of the 2025 site-wide redesign, carried out the 2026 site-structure overhaul solo, improved job search and the WordPress–Lever integration, and rolled out the 2024 brand refresh.  
+  `Next.js` · `React` · `SCSS` · `GSAP` · `Headless WordPress` · `Google App Engine`
+
+- **Arnold** *(Architect & Sole Developer, 2026 – Present)* — Addcode's modular CMS platform, live across three production domains. Check-gated client-repo release pipeline (59 versioned releases with risk levels and rollback instructions), live-preview editorial feedback tool, optional multi-tenancy, MongoDB/PostgreSQL support with migrations, Microsoft & Google SSO, human-reviewed AI translation, and 6,000+ automated tests.  
+  `Next.js 16` · `React 19` · `TypeScript` · `Payload CMS 3` · `MongoDB` · `PostgreSQL` · `Vercel`
+
+- **Next.js & Payload CMS Client Sites** *(Technical Owner, 2025 – 2026)* — Sole developer of five live production sites and technical owner of a sixth: [sqarp.com](https://sqarp.com) (seeded Arnold), [tullholmen.se](https://tullholmen.se) (migrated to Arnold), [min-skola.se](https://min-skola.se) & [magitaskolan.se](https://magitaskolan.se) (multi-tenant Arnold), [stonewallspacesinitiative.se](https://stonewallspacesinitiative.se), and [spotscale.com](https://spotscale.com).  
+  `Next.js` · `TypeScript` · `Payload CMS` · `MongoDB` · `PostgreSQL` · `Vercel`
+
+- **Spotify for Partners & The Ringer** *(Developer, 2023 – 2026)* — Contributed alongside partner-agency teams on Spotify's partner portal (bulk asset downloads via Zustand & GraphQL, 2024 brand refresh) and The Ringer's monorepo (Storybook UI components, poll block, draft guide filters).  
+  `Next.js` · `TypeScript` · `GraphQL` · `Zustand` · `Tailwind CSS` · `Storybook`
+
+- **WordPress Client Platforms & Internal Tooling** *(Developer, 2023 – Present)* — Multi-market product and corporate platforms including [steelwrist.com](https://steelwrist.com) (synced multilingual product tables, DocRaptor PDF output, custom WPML/FacetWP plugins), [senseair.com](https://senseair.com), [tykoflex.se](https://tykoflex.se), [svab.se](https://svab.se), and [kandyz.se](https://kandyz.se), plus an internal website monitoring tool (`Next.js` · `Python` · `Flask`).  
+  `WordPress` · `PHP` · `ACF Pro` · `WPML` · `FacetWP` · `Gravity Forms` · `WooCommerce`
+
+## Public Projects
+
+- **[scenthub (Fragdex)](https://github.com/Atcheee/scenthub)** — Fragrance catalog, comparisons, clones, and 22 scent game modes ([live](https://fragdex.vercel.app/)) · `TypeScript` · `Next.js`
+- **[DinSL](https://github.com/Atcheee/DinSL)** — Real-time Stockholm SL public transit departure times ([live](https://din-sl-web.vercel.app)) · `TypeScript`
+- **[playback-plus](https://github.com/Atcheee/playback-plus)** — Browser extension with skipping, playback speed, and shortcuts for YouTube, Crunchyroll, HBO Max, and Disney+ · `JavaScript`
+- **[PriceRunner-price-sorter](https://github.com/Atcheee/PriceRunner-price-sorter)** — Browser extension that sorts PriceRunner listings by savings · `JavaScript`
+
+## Core Skills
+
+| Area | Stack & Focus |
+| --- | --- |
+| **Frontend** | TypeScript, JavaScript, Next.js (App & Pages Router), React, Tailwind CSS, SCSS, LESS, GSAP, Vue, Svelte, Responsive Design, Accessibility |
+| **Backend, Data & CMS** | Payload CMS, Node.js, Express, MongoDB, PostgreSQL, MySQL, GraphQL, REST APIs, PHP, WordPress, WooCommerce, ACF Pro, WPML, FacetWP, Gravity Forms |
+| **Quality & Operations** | Vitest, Playwright, GitHub Actions, Vercel, Google App Engine, Cloudflare, SSR/SSG/ISR, Caching, SEO, Release Management |
+| **Leadership & Delivery** | Project Management, Scoping & Estimation, Technical Coordination, Client Communication, QA, Launch & Incident Handling |
+
+---
+
+Languages: Swedish & English (professional working proficiency)
